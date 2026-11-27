@@ -151,7 +151,7 @@ export const codeDarkTheme: ThemeRegistration = {
     },
     {
       scope: ['markup.list', 'punctuation.definition.list', 'markup.heading'],
-      settings: { foreground: '#5ec4ff' },
+      settings: { foreground: '#5cc9f5' },
     },
     {
       scope: ['markup.underline.link', 'string.other.link'],
@@ -283,4 +283,6 @@ export const codeThemes = {
   'mono-dark': 'github-dark-default',
   'supabase-light': 'vitesse-light',
   'supabase-dark': 'vitesse-dark',
+  'perpetuity-light': 'min-light',
+  'perpetuity-dark': 'min-dark',
 } satisfies Record<string, BundledTheme | ThemeRegistration>

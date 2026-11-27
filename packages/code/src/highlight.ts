@@ -6,7 +6,7 @@ import { codeToTokens } from 'shiki'
 import { codeThemes } from './themes.ts'
 import type { CodeLine } from './types.ts'
 
-export type CodeLang = 'tsx' | 'bash' | 'css' | 'html'
+export type CodeLang = 'tsx' | 'bash' | 'css' | 'html' | 'md'
 
 export async function highlight(
   code: string,
