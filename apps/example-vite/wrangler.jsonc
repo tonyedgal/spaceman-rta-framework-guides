@@ -1,0 +1,14 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "spaceman-rta-guide-vite",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./deploy",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+  },
+  "routes": [
+    { "pattern": "rta.spaceman.sh/guides/vite/*", "zone_name": "spaceman.sh" },
+  ],
+  "workers_dev": false,
+}
