@@ -1,11 +1,5 @@
-import React from 'react'
+import { GuideView } from '../components/guide-view'
 
-import ThemeSection from '@/components/ThemeSection'
-
-export default function Home(): React.JSX.Element {
-  return (
-    <main className='min-h-screen bg-transparent transition-colors'>
-      <ThemeSection />
-    </main>
-  )
+export default function Page() {
+  return <GuideView />
 }

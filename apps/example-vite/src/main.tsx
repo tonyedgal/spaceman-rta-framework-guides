@@ -1,6 +1,5 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter } from 'react-router'
 
 import { ViteThemeProvider } from '@space-man/react-theme-animation'
 
@@ -12,22 +11,20 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ViteThemeProvider
       defaultTheme='system'
+      themes={['light', 'dark', 'system']}
       defaultColorTheme='default'
       storageKey='theme'
       colorStorageKey='color-theme'
       colorThemes={[
         'default',
-        'blue',
-        'green',
-        'purple',
         'caffeine',
         'mono',
         'supabase',
+        'mocha',
+        'perpetuity',
       ]}
     >
-      <BrowserRouter basename={import.meta.env.BASE_URL}>
-        <App />
-      </BrowserRouter>
+      <App />
     </ViteThemeProvider>
   </StrictMode>,
 )
