@@ -1,0 +1,28 @@
+{
+  "name": "@guides/page",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./styles.css": "./styles.css",
+    "./content": "./src/content.ts",
+    "./highlight": "./src/highlight.ts",
+    "./GuidePage": "./src/GuidePage.tsx"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist-mono": "5.3.0",
+    "@fontsource-variable/inter": "5.3.0",
+    "@guides/code": "workspace:*",
+    "@radix-ui/react-dialog": "^1.3.1",
+    "clsx": "^2.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "typescript": "~5.9.3"
+  },
+  "peerDependencies": {
+    "motion": ">=12",
+    "react": ">=18"
+  }
+}
