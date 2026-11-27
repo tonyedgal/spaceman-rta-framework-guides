@@ -17,8 +17,8 @@ export default defineConfig({
     tailwindcss(),
     tanstackStart({
       router: { basepath: '/guides/tanstack' },
-      prerender: { enabled: true, crawlLinks: true, autoSubfolderIndex: true },
-      pages: [{ path: '/' }, { path: '/hook' }, { path: '/cards' }],
+      prerender: { enabled: true, crawlLinks: false, autoSubfolderIndex: true },
+      pages: [{ path: '/' }],
     }),
     viteReact(),
   ],

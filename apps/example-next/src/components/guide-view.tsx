@@ -1,0 +1,26 @@
+'use client'
+
+import { GuidePage } from '@guides/page/GuidePage'
+
+import { useTheme } from '@space-man/react-theme-animation'
+
+import code from '../generated/guide-code.json'
+import { ThemeToggle } from './theme-toggle'
+
+export function GuideView() {
+  const { theme, resolvedTheme, switchTheme } = useTheme()
+
+  return (
+    <GuidePage
+      id='next'
+      code={code}
+      toggle={<ThemeToggle />}
+      theme={{
+        theme,
+        resolvedTheme,
+        ready: true,
+        switchTheme: (next, element) => void switchTheme(next, { element }),
+      }}
+    />
+  )
+}

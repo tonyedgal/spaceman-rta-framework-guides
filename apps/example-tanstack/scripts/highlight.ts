@@ -1,10 +1,15 @@
 import { fileURLToPath } from 'node:url'
 
-import { writeTokens } from '@guides/code/highlight'
+import { writeGuideTokens } from '@guides/page/highlight'
 
-import { snippets } from '../src/lib/snippets.ts'
+const file = (path: string): string =>
+  fileURLToPath(new URL(`../${path}`, import.meta.url))
 
-await writeTokens(
-  fileURLToPath(new URL('../src/generated/code-tokens.json', import.meta.url)),
-  snippets,
+await writeGuideTokens(
+  'tanstack',
+  {
+    root: { path: file('src/routes/__root.tsx') },
+    toggle: { path: file('src/components/theme-toggle.tsx') },
+  },
+  file('src/generated/guide-code.json'),
 )
