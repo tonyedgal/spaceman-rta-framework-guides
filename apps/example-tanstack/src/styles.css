@@ -1,6 +1,8 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
+@import '@guides/code/code.css';
 @source '../node_modules/@space-man/react-theme-animation/dist';
+@source '../../../packages/code/src';
 
 @custom-variant dark {
   &:is(.dark *) {

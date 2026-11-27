@@ -3,12 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vite build && node scripts/stage-deploy.mjs",
-    "dev": "vite dev --port 5183 --strictPort",
+    "build": "pnpm highlight && vite build && node scripts/stage-deploy.mjs",
+    "dev": "pnpm highlight && vite dev --port 5183 --strictPort",
+    "highlight": "node scripts/highlight.ts",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@guides/code": "workspace:*",
     "@radix-ui/react-select": "^2.3.7",
     "@radix-ui/react-slot": "^1.3.3",
     "@space-man/react-theme-animation": "^3.0.1",

@@ -1,7 +1,10 @@
+import { CodeBlock } from '@guides/code/CodeBlock'
 import React from 'react'
 
 import { useTanStackTheme } from '@space-man/react-theme-animation'
 
+import codeTokens from '../generated/code-tokens.json'
+import { snippets } from '../lib/snippets'
 import { ThemeSelector } from './ThemeSelector'
 import { ThemeSwitcher } from './ThemeSwitcher'
 
@@ -14,32 +17,6 @@ const colorThemes = [
   'mono',
   'supabase',
 ]
-
-const install =
-  'npm install @space-man/react-theme-animation motion @radix-ui/react-select'
-
-const usage = `// src/routes/__root.tsx
-import {
-  TanStackStartThemeScript,
-  TanStackThemeProvider,
-} from '@space-man/react-theme-animation'
-
-<html lang="en" suppressHydrationWarning>
-  <head>
-    <TanStackStartThemeScript defaultTheme="system" systemThemeMode="css" />
-    <HeadContent />
-  </head>
-  <body>
-    <TanStackThemeProvider
-      defaultTheme="system"
-      systemThemeMode="css"
-      colorThemes={['default', 'blue', 'green', 'purple', 'caffeine', 'mono', 'supabase']}
-    >
-      {children}
-    </TanStackThemeProvider>
-    <Scripts />
-  </body>
-</html>`
 
 export function ThemeSection(): React.JSX.Element {
   const { theme, resolvedTheme, colorTheme } = useTanStackTheme()
@@ -106,15 +83,20 @@ export function ThemeSection(): React.JSX.Element {
           <div className='border-border bg-background space-y-4 rounded-lg border p-6 text-sm'>
             <div>
               <h3 className='mb-2 font-semibold'>Install</h3>
-              <pre className='bg-muted overflow-x-auto rounded p-3 font-mono text-xs'>
-                <code>{install}</code>
-              </pre>
+              <CodeBlock
+                tokens={codeTokens.install}
+                code={snippets.install.code}
+                copyLabel='Copy install command'
+              />
             </div>
             <div>
               <h3 className='mb-2 font-semibold'>Provider and controls</h3>
-              <pre className='bg-muted overflow-x-auto rounded p-3 font-mono text-xs'>
-                <code>{usage}</code>
-              </pre>
+              <CodeBlock
+                tokens={codeTokens.usage}
+                code={snippets.usage.code}
+                caption={snippets.usage.file}
+                lineNumbers
+              />
             </div>
           </div>
         </section>

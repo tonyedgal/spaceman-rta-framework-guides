@@ -3,11 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "next build && node scripts/stage-deploy.mjs",
-    "dev": "next dev --turbopack --port 5181",
+    "build": "pnpm highlight && next build && node scripts/stage-deploy.mjs",
+    "dev": "pnpm highlight && next dev --turbopack --port 5181",
+    "highlight": "node scripts/highlight.ts",
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
+    "@guides/code": "workspace:*",
     "@radix-ui/react-select": "^2.3.7",
     "@radix-ui/react-slot": "^1.3.3",
     "@space-man/react-theme-animation": "^3.0.1",

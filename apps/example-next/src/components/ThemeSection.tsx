@@ -1,5 +1,6 @@
 'use client'
 
+import { CodeBlock } from '@guides/code/CodeBlock'
 import React from 'react'
 
 import {
@@ -7,6 +8,9 @@ import {
   ThemeSwitcher,
   useNextTheme,
 } from '@space-man/react-theme-animation'
+
+import codeTokens from '../generated/code-tokens.json'
+import { snippets } from '../lib/snippets'
 
 const colorThemes = [
   'default',
@@ -17,32 +21,6 @@ const colorThemes = [
   'mono',
   'supabase',
 ]
-
-const install =
-  'npm install @space-man/react-theme-animation motion @radix-ui/react-select'
-
-const usage = `// src/components/theme/theme-provider.tsx
-'use client'
-
-import { ThemeProvider } from '@space-man/react-theme-animation'
-
-export function Providers({ children }) {
-  return (
-    <ThemeProvider
-      attribute="class"
-      defaultTheme="system"
-      colorThemes={['default', 'blue', 'green', 'purple', 'caffeine', 'mono', 'supabase']}
-    >
-      {children}
-    </ThemeProvider>
-  )
-}
-
-// anywhere inside the provider
-import { ThemeSwitcher, ThemeSelector } from '@space-man/react-theme-animation'
-
-<ThemeSwitcher themes={['light', 'dark', 'system']} />
-<ThemeSelector colorThemes={['default', 'blue', 'green']} />`
 
 export function ThemeSection(): React.JSX.Element {
   const { theme, resolvedTheme, colorTheme } = useNextTheme()
@@ -106,15 +84,20 @@ export function ThemeSection(): React.JSX.Element {
           <div className='border-border bg-background space-y-4 rounded-lg border p-6 text-sm'>
             <div>
               <h3 className='mb-2 font-semibold'>Install</h3>
-              <pre className='bg-muted overflow-x-auto rounded p-3 font-mono text-xs'>
-                <code>{install}</code>
-              </pre>
+              <CodeBlock
+                tokens={codeTokens.install}
+                code={snippets.install.code}
+                copyLabel='Copy install command'
+              />
             </div>
             <div>
               <h3 className='mb-2 font-semibold'>Provider and controls</h3>
-              <pre className='bg-muted overflow-x-auto rounded p-3 font-mono text-xs'>
-                <code>{usage}</code>
-              </pre>
+              <CodeBlock
+                tokens={codeTokens.usage}
+                code={snippets.usage.code}
+                caption={snippets.usage.file}
+                lineNumbers
+              />
             </div>
           </div>
         </section>
