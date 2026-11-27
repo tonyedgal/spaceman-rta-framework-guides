@@ -1,0 +1,23 @@
+{
+  "name": "@guides/code",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./CodeBlock": "./src/CodeBlock.tsx",
+    "./highlight": "./src/highlight.ts",
+    "./types": "./src/types.ts",
+    "./code.css": "./code.css"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "shiki": "4.6.0",
+    "typescript": "~5.9.3"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
