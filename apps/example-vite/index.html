@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      ;(function () {
+        try {
+          var d = document.documentElement
+          var theme = localStorage.getItem('theme') || 'system'
+          var color = localStorage.getItem('color-theme') || 'default'
+          var dark =
+            theme === 'dark' ||
+            (theme === 'system' &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches)
+          if (dark) d.classList.add('dark')
+          d.style.colorScheme = dark ? 'dark' : 'light'
+          d.classList.add('theme-' + color)
+        } catch (e) {}
+      })()
+    </script>
+    <title>Vite theme animation guide · Spaceman React Theme Animation</title>
+    <meta
+      name="description"
+      content="Animated dark mode and color themes in a Vite React SPA, with view transitions and no theme flash. A working guide for @space-man/react-theme-animation."
+    />
+    <link rel="canonical" href="https://rta.spaceman.sh/guides/vite/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Spaceman React Theme Animation" />
+    <meta
+      property="og:title"
+      content="Vite theme animation guide · Spaceman React Theme Animation"
+    />
+    <meta
+      property="og:description"
+      content="Animated dark mode and color themes in a Vite React SPA, with view transitions and no theme flash. A working guide for @space-man/react-theme-animation."
+    />
+    <meta property="og:url" content="https://rta.spaceman.sh/guides/vite/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/guides/vite/favicon.ico" />
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
