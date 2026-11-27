@@ -14,8 +14,11 @@ copy the setup straight into your own project.
 | Vite (React SPA)     | https://rta.spaceman.sh/guides/vite/     | [`apps/example-vite`](./apps/example-vite)         | `ViteThemeProvider`, inline script in `index.html`                |
 | TanStack Start       | https://rta.spaceman.sh/guides/tanstack/ | [`apps/example-tanstack`](./apps/example-tanstack) | `TanStackStartThemeScript` + `TanStackThemeProvider`, prerendered |
 
-Each guide has three pages: the prebuilt controls, the `useThemeAnimation` hook with
-three reveal effects, and color-theme buttons.
+Each guide is one page in the rta.spaceman.sh design: the light, dark and system modes
+with a live switch, the framework adapter code (read from the app's own files at build
+time), a theme toggle, the install command, and a Get started button that opens the
+agent setup prompt. The shared page lives in [`packages/page`](./packages/page) and the
+build-time shiki highlighting in [`packages/code`](./packages/code).
 
 ## Run a guide
 
