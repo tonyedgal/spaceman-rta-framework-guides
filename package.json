@@ -1,0 +1,29 @@
+{
+  "name": "spaceman-rta-framework-guides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "turbo run build",
+    "build:next": "turbo run build --filter=example-next",
+    "build:tanstack": "turbo run build --filter=example-tanstack",
+    "build:vite": "turbo run build --filter=example-vite",
+    "build:vite:ionify": "pnpm --filter example-vite exec ionify build --out-dir dist-ionify",
+    "deploy:next": "pnpm build:next && pnpm --filter example-next exec wrangler deploy",
+    "deploy:tanstack": "pnpm build:tanstack && pnpm --filter example-tanstack exec wrangler deploy",
+    "deploy:vite": "pnpm build:vite && pnpm --filter example-vite exec wrangler deploy",
+    "dev:next": "pnpm --filter example-next dev",
+    "dev:tanstack": "pnpm --filter example-tanstack dev",
+    "dev:vite": "pnpm --filter example-vite dev",
+    "format": "oxfmt --check .",
+    "format:fix": "oxfmt .",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "@ionify/ionify": "0.1.38",
+    "oxfmt": "0.71.0",
+    "turbo": "^2.11.13",
+    "typescript": "~5.9.3",
+    "wrangler": "^4.150.0"
+  },
+  "packageManager": "pnpm@10.18.3"
+}

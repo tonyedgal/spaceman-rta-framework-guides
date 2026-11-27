@@ -1,0 +1,12 @@
+packages:
+  - 'apps/*'
+
+minimumReleaseAge: 10080
+
+onlyBuiltDependencies:
+  - '@ionify/ionify'
+  - '@swc/core'
+  - '@tailwindcss/oxide'
+  - esbuild
+  - sharp
+  - workerd
