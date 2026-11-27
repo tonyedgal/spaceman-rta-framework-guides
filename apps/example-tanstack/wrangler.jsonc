@@ -1,0 +1,17 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "spaceman-rta-guide-tanstack",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./deploy",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+  },
+  "routes": [
+    {
+      "pattern": "rta.spaceman.sh/guides/tanstack/*",
+      "zone_name": "spaceman.sh",
+    },
+  ],
+  "workers_dev": false,
+}
