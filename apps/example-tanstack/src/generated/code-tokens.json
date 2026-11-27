@@ -1,0 +1,2173 @@
+{
+  "install": [
+    {
+      "k": "l0",
+      "t": [
+        {
+          "k": "l0t0",
+          "c": "npm",
+          "s": {
+            "--shiki-sand-light": "#DE8601",
+            "--shiki-sand-dark": "#FFD493",
+            "--shiki-caffeine-light": "#B57614",
+            "--shiki-caffeine-dark": "#FABD2F",
+            "--shiki-mono-light": "#6F42C1",
+            "--shiki-mono-dark": "#FFA657",
+            "--shiki-supabase-light": "#59873A",
+            "--shiki-supabase-dark": "#80A665"
+          }
+        },
+        {
+          "k": "l0t1",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l0t2",
+          "c": "install",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l0t3",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l0t4",
+          "c": "@space-man/react-theme-animation",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l0t5",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l0t6",
+          "c": "motion",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l0t7",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l0t8",
+          "c": "@radix-ui/react-select",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "k": "l0",
+      "t": [
+        {
+          "k": "l0t0",
+          "c": "import",
+          "s": {
+            "--shiki-sand-light": "#1585B3",
+            "--shiki-sand-dark": "#5CC9F5",
+            "--shiki-caffeine-light": "#9D0006",
+            "--shiki-caffeine-dark": "#FB4934",
+            "--shiki-mono-light": "#D73A49",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#1E754F",
+            "--shiki-supabase-dark": "#4D9375"
+          }
+        },
+        {
+          "k": "l0t1",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l0t2",
+          "c": "{",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l1",
+      "t": [
+        {
+          "k": "l1t0",
+          "c": "  ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l1t1",
+          "c": "TanStackStartThemeScript",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l1t2",
+          "c": ",",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l2",
+      "t": [
+        {
+          "k": "l2t0",
+          "c": "  ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l2t1",
+          "c": "TanStackThemeProvider",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l2t2",
+          "c": ",",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l3",
+      "t": [
+        {
+          "k": "l3t0",
+          "c": "}",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l3t1",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l3t2",
+          "c": "from",
+          "s": {
+            "--shiki-sand-light": "#1585B3",
+            "--shiki-sand-dark": "#5CC9F5",
+            "--shiki-caffeine-light": "#9D0006",
+            "--shiki-caffeine-dark": "#FB4934",
+            "--shiki-mono-light": "#D73A49",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#1E754F",
+            "--shiki-supabase-dark": "#4D9375"
+          }
+        },
+        {
+          "k": "l3t3",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l3t4",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l3t5",
+          "c": "@space-man/react-theme-animation",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l3t6",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l4",
+      "t": []
+    },
+    {
+      "k": "l5",
+      "t": [
+        {
+          "k": "l5t0",
+          "c": "<",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l5t1",
+          "c": "html",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#22863A",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#1E754F",
+            "--shiki-supabase-dark": "#4D9375"
+          }
+        },
+        {
+          "k": "l5t2",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l5t3",
+          "c": "lang",
+          "s": {
+            "--shiki-sand-light": "#B81AE6",
+            "--shiki-sand-dark": "#DA68FB",
+            "--shiki-caffeine-light": "#B57614",
+            "--shiki-caffeine-dark": "#FABD2F",
+            "--shiki-mono-light": "#6F42C1",
+            "--shiki-mono-dark": "#79C0FF",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l5t4",
+          "c": "=",
+          "s": {
+            "--shiki-sand-light": "#1585B3",
+            "--shiki-sand-dark": "#5CC9F5",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#D73A49",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l5t5",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l5t6",
+          "c": "en",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l5t7",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l5t8",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l5t9",
+          "c": "suppressHydrationWarning",
+          "s": {
+            "--shiki-sand-light": "#B81AE6",
+            "--shiki-sand-dark": "#DA68FB",
+            "--shiki-caffeine-light": "#B57614",
+            "--shiki-caffeine-dark": "#FABD2F",
+            "--shiki-mono-light": "#6F42C1",
+            "--shiki-mono-dark": "#79C0FF",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l5t10",
+          "c": ">",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l6",
+      "t": [
+        {
+          "k": "l6t0",
+          "c": "  ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l6t1",
+          "c": "<",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l6t2",
+          "c": "head",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#22863A",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#1E754F",
+            "--shiki-supabase-dark": "#4D9375"
+          }
+        },
+        {
+          "k": "l6t3",
+          "c": ">",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l7",
+      "t": [
+        {
+          "k": "l7t0",
+          "c": "    ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l7t1",
+          "c": "<",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l7t2",
+          "c": "TanStackStartThemeScript",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#005CC5",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#998418",
+            "--shiki-supabase-dark": "#B8A965"
+          }
+        },
+        {
+          "k": "l7t3",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l7t4",
+          "c": "defaultTheme",
+          "s": {
+            "--shiki-sand-light": "#B81AE6",
+            "--shiki-sand-dark": "#DA68FB",
+            "--shiki-caffeine-light": "#B57614",
+            "--shiki-caffeine-dark": "#FABD2F",
+            "--shiki-mono-light": "#6F42C1",
+            "--shiki-mono-dark": "#79C0FF",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l7t5",
+          "c": "=",
+          "s": {
+            "--shiki-sand-light": "#1585B3",
+            "--shiki-sand-dark": "#5CC9F5",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#D73A49",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l7t6",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l7t7",
+          "c": "system",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l7t8",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l7t9",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l7t10",
+          "c": "systemThemeMode",
+          "s": {
+            "--shiki-sand-light": "#B81AE6",
+            "--shiki-sand-dark": "#DA68FB",
+            "--shiki-caffeine-light": "#B57614",
+            "--shiki-caffeine-dark": "#FABD2F",
+            "--shiki-mono-light": "#6F42C1",
+            "--shiki-mono-dark": "#79C0FF",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l7t11",
+          "c": "=",
+          "s": {
+            "--shiki-sand-light": "#1585B3",
+            "--shiki-sand-dark": "#5CC9F5",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#D73A49",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l7t12",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l7t13",
+          "c": "css",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l7t14",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l7t15",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l7t16",
+          "c": "/>",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l8",
+      "t": [
+        {
+          "k": "l8t0",
+          "c": "    ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l8t1",
+          "c": "<",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l8t2",
+          "c": "HeadContent",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#005CC5",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#998418",
+            "--shiki-supabase-dark": "#B8A965"
+          }
+        },
+        {
+          "k": "l8t3",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l8t4",
+          "c": "/>",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l9",
+      "t": [
+        {
+          "k": "l9t0",
+          "c": "  ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l9t1",
+          "c": "</",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l9t2",
+          "c": "head",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#22863A",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#1E754F",
+            "--shiki-supabase-dark": "#4D9375"
+          }
+        },
+        {
+          "k": "l9t3",
+          "c": ">",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l10",
+      "t": [
+        {
+          "k": "l10t0",
+          "c": "  ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l10t1",
+          "c": "<",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l10t2",
+          "c": "body",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#22863A",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#1E754F",
+            "--shiki-supabase-dark": "#4D9375"
+          }
+        },
+        {
+          "k": "l10t3",
+          "c": ">",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l11",
+      "t": [
+        {
+          "k": "l11t0",
+          "c": "    ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l11t1",
+          "c": "<",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l11t2",
+          "c": "TanStackThemeProvider",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#005CC5",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#998418",
+            "--shiki-supabase-dark": "#B8A965"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l12",
+      "t": [
+        {
+          "k": "l12t0",
+          "c": "      ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l12t1",
+          "c": "defaultTheme",
+          "s": {
+            "--shiki-sand-light": "#B81AE6",
+            "--shiki-sand-dark": "#DA68FB",
+            "--shiki-caffeine-light": "#B57614",
+            "--shiki-caffeine-dark": "#FABD2F",
+            "--shiki-mono-light": "#6F42C1",
+            "--shiki-mono-dark": "#79C0FF",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l12t2",
+          "c": "=",
+          "s": {
+            "--shiki-sand-light": "#1585B3",
+            "--shiki-sand-dark": "#5CC9F5",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#D73A49",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l12t3",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l12t4",
+          "c": "system",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l12t5",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l13",
+      "t": [
+        {
+          "k": "l13t0",
+          "c": "      ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l13t1",
+          "c": "systemThemeMode",
+          "s": {
+            "--shiki-sand-light": "#B81AE6",
+            "--shiki-sand-dark": "#DA68FB",
+            "--shiki-caffeine-light": "#B57614",
+            "--shiki-caffeine-dark": "#FABD2F",
+            "--shiki-mono-light": "#6F42C1",
+            "--shiki-mono-dark": "#79C0FF",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l13t2",
+          "c": "=",
+          "s": {
+            "--shiki-sand-light": "#1585B3",
+            "--shiki-sand-dark": "#5CC9F5",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#D73A49",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l13t3",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l13t4",
+          "c": "css",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l13t5",
+          "c": "\"",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l14",
+      "t": [
+        {
+          "k": "l14t0",
+          "c": "      ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l14t1",
+          "c": "colorThemes",
+          "s": {
+            "--shiki-sand-light": "#B81AE6",
+            "--shiki-sand-dark": "#DA68FB",
+            "--shiki-caffeine-light": "#B57614",
+            "--shiki-caffeine-dark": "#FABD2F",
+            "--shiki-mono-light": "#6F42C1",
+            "--shiki-mono-dark": "#79C0FF",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l14t2",
+          "c": "=",
+          "s": {
+            "--shiki-sand-light": "#1585B3",
+            "--shiki-sand-dark": "#5CC9F5",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#D73A49",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t3",
+          "c": "{",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t4",
+          "c": "[",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t5",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t6",
+          "c": "default",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l14t7",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t8",
+          "c": ",",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t9",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l14t10",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t11",
+          "c": "blue",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l14t12",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t13",
+          "c": ",",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t14",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l14t15",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t16",
+          "c": "green",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l14t17",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t18",
+          "c": ",",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t19",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l14t20",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t21",
+          "c": "purple",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l14t22",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t23",
+          "c": ",",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t24",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l14t25",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t26",
+          "c": "caffeine",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l14t27",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t28",
+          "c": ",",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t29",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l14t30",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t31",
+          "c": "mono",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l14t32",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t33",
+          "c": ",",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t34",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l14t35",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t36",
+          "c": "supabase",
+          "s": {
+            "--shiki-sand-light": "#10A380",
+            "--shiki-sand-dark": "#23EBC0",
+            "--shiki-caffeine-light": "#79740E",
+            "--shiki-caffeine-dark": "#B8BB26",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B56959",
+            "--shiki-supabase-dark": "#C98A7D"
+          }
+        },
+        {
+          "k": "l14t37",
+          "c": "'",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#032F62",
+            "--shiki-mono-dark": "#A5D6FF",
+            "--shiki-supabase-light": "#B5695977",
+            "--shiki-supabase-dark": "#C98A7D77"
+          }
+        },
+        {
+          "k": "l14t38",
+          "c": "]",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l14t39",
+          "c": "}",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l15",
+      "t": [
+        {
+          "k": "l15t0",
+          "c": "    ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l15t1",
+          "c": ">",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l16",
+      "t": [
+        {
+          "k": "l16t0",
+          "c": "      ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l16t1",
+          "c": "{",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l16t2",
+          "c": "children",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#B07D48",
+            "--shiki-supabase-dark": "#BD976A"
+          }
+        },
+        {
+          "k": "l16t3",
+          "c": "}",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#7C6F64",
+            "--shiki-caffeine-dark": "#A89984",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#FF7B72",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l17",
+      "t": [
+        {
+          "k": "l17t0",
+          "c": "    ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l17t1",
+          "c": "</",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l17t2",
+          "c": "TanStackThemeProvider",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#005CC5",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#998418",
+            "--shiki-supabase-dark": "#B8A965"
+          }
+        },
+        {
+          "k": "l17t3",
+          "c": ">",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l18",
+      "t": [
+        {
+          "k": "l18t0",
+          "c": "    ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l18t1",
+          "c": "<",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l18t2",
+          "c": "Scripts",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#005CC5",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#998418",
+            "--shiki-supabase-dark": "#B8A965"
+          }
+        },
+        {
+          "k": "l18t3",
+          "c": " ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l18t4",
+          "c": "/>",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l19",
+      "t": [
+        {
+          "k": "l19t0",
+          "c": "  ",
+          "s": {
+            "--shiki-sand-light": "#8388AD",
+            "--shiki-sand-dark": "#9898A2",
+            "--shiki-caffeine-light": "#3C3836",
+            "--shiki-caffeine-dark": "#EBDBB2",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#393A34",
+            "--shiki-supabase-dark": "#DBD7CAEE"
+          }
+        },
+        {
+          "k": "l19t1",
+          "c": "</",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l19t2",
+          "c": "body",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#22863A",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#1E754F",
+            "--shiki-supabase-dark": "#4D9375"
+          }
+        },
+        {
+          "k": "l19t3",
+          "c": ">",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    },
+    {
+      "k": "l20",
+      "t": [
+        {
+          "k": "l20t0",
+          "c": "</",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        },
+        {
+          "k": "l20t1",
+          "c": "html",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#427B58",
+            "--shiki-caffeine-dark": "#8EC07C",
+            "--shiki-mono-light": "#22863A",
+            "--shiki-mono-dark": "#7EE787",
+            "--shiki-supabase-light": "#1E754F",
+            "--shiki-supabase-dark": "#4D9375"
+          }
+        },
+        {
+          "k": "l20t2",
+          "c": ">",
+          "s": {
+            "--shiki-sand-light": "#6366B3",
+            "--shiki-sand-dark": "#ACAFFF",
+            "--shiki-caffeine-light": "#076678",
+            "--shiki-caffeine-dark": "#83A598",
+            "--shiki-mono-light": "#24292E",
+            "--shiki-mono-dark": "#E6EDF3",
+            "--shiki-supabase-light": "#999999",
+            "--shiki-supabase-dark": "#666666"
+          }
+        }
+      ]
+    }
+  ]
+}

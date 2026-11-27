@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   basePath: '/guides/next',
   trailingSlash: true,
   images: { unoptimized: true },
+  transpilePackages: ['@guides/code'],
 }
 
 export default nextConfig
