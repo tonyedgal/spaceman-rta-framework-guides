@@ -1,4 +1,5 @@
 import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
+import React from 'react'
 import type { ReactNode } from 'react'
 
 import {
@@ -19,7 +20,9 @@ const colorThemes = [
 
 export const Route = createRootRoute({ head, shellComponent: RootDocument })
 
-function RootDocument({ children }: { readonly children: ReactNode }) {
+function RootDocument({
+  children,
+}: Readonly<{ children: ReactNode }>): React.JSX.Element {
   return (
     <html lang='en' suppressHydrationWarning>
       <head>

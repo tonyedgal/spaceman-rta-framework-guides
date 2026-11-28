@@ -1,6 +1,8 @@
+import React from 'react'
+
 import { useViteTheme } from '@space-man/react-theme-animation'
 
-export function ThemeToggle() {
+export function ThemeToggle(): React.JSX.Element {
   const { resolvedTheme, switchTheme, ref } = useViteTheme()
   const next = resolvedTheme === 'dark' ? 'light' : 'dark'
 
@@ -11,7 +13,7 @@ export function ThemeToggle() {
       onClick={() => void switchTheme(next)}
       className='press btn btn-primary'
     >
-      Switch to {next}
+      {`Switch to ${next}`}
     </button>
   )
 }

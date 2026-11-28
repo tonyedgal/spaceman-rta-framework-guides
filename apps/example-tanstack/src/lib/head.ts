@@ -1,12 +1,16 @@
+import type { RootRouteOptions } from '@tanstack/react-router'
+
 import appCss from '../styles.css?url'
 
 const title =
   'TanStack Start theme animation guide · Spaceman React Theme Animation'
+
 const description =
   'Animated dark mode and color themes in a TanStack Start app, with view transitions and no theme flash. A working guide for @space-man/react-theme-animation.'
+
 const url = 'https://rta.spaceman.sh/guides/tanstack/'
 
-export const head = () => ({
+export const head = (): ReturnType<NonNullable<RootRouteOptions['head']>> => ({
   meta: [
     { charSet: 'utf-8' },
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },

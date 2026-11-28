@@ -1,11 +1,12 @@
 import { GuidePage } from '@guides/page/GuidePage'
+import React from 'react'
 
 import { useViteTheme } from '@space-man/react-theme-animation'
 
 import { ThemeToggle } from './components/theme-toggle'
 import code from './generated/guide-code.json'
 
-export default function App() {
+export default function App(): React.JSX.Element {
   const { theme, resolvedTheme, switchTheme } = useViteTheme()
 
   return (

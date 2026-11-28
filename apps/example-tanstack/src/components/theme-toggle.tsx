@@ -1,6 +1,8 @@
+import React from 'react'
+
 import { useTanStackTheme } from '@space-man/react-theme-animation'
 
-export function ThemeToggle() {
+export function ThemeToggle(): React.JSX.Element {
   const { resolvedTheme, switchTheme, ref, isHydrated } = useTanStackTheme()
   const next = resolvedTheme === 'dark' ? 'light' : 'dark'
 
@@ -12,7 +14,7 @@ export function ThemeToggle() {
       onClick={() => void switchTheme(next)}
       className='press btn btn-primary'
     >
-      Switch to {next}
+      {`Switch to ${next}`}
     </button>
   )
 }

@@ -1,3 +1,4 @@
+import React from 'react'
 import type { ReactNode } from 'react'
 
 import { Providers } from './providers'
@@ -8,9 +9,9 @@ export { metadata } from './metadata'
 
 export default function RootLayout({
   children,
-}: {
-  readonly children: ReactNode
-}) {
+}: Readonly<{
+  children: ReactNode
+}>): React.JSX.Element {
   return (
     <html lang='en' suppressHydrationWarning>
       <body>

@@ -1,4 +1,4 @@
-import { StrictMode } from 'react'
+import React from 'react'
 import { createRoot } from 'react-dom/client'
 
 import { ViteThemeProvider } from '@space-man/react-theme-animation'
@@ -7,8 +7,12 @@ import App from './App'
 
 import './styles.css'
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
+const root = document.getElementById('root')
+
+if (root === null) throw new Error('Missing #root element')
+
+createRoot(root).render(
+  <React.StrictMode>
     <ViteThemeProvider
       defaultTheme='system'
       themes={['light', 'dark', 'system']}
@@ -26,5 +30,5 @@ createRoot(document.getElementById('root')!).render(
     >
       <App />
     </ViteThemeProvider>
-  </StrictMode>,
+  </React.StrictMode>,
 )
