@@ -13,4 +13,4 @@ onlyBuiltDependencies:
   - workerd
 
 overrides:
-  '@space-man/react-theme-animation': link:../worktrees/spaceman-landing/packages/react-theme-animation
+  '@space-man/react-theme-animation': file:../worktrees/spaceman-landing/packages/react-theme-animation
