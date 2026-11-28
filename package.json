@@ -29,5 +29,8 @@
     "typescript": "~5.9.3",
     "wrangler": "^4.150.0"
   },
-  "packageManager": "pnpm@10.18.3"
+  "packageManager": "pnpm@10.18.3",
+  "@parcel/resolver-default": {
+    "packageExports": true
+  }
 }

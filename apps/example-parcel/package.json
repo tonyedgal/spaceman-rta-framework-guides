@@ -1,0 +1,25 @@
+{
+  "name": "example-parcel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/html.mjs && parcel build index.html --dist-dir dist",
+    "dev": "node scripts/html.mjs && parcel index.html --port 5188",
+    "html": "node scripts/html.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@radix-ui/react-select": "^2.3.7",
+    "@space-man/react-theme-animation": "^3.0.1",
+    "motion": "^14.0.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "parcel": "^2.16.4",
+    "typescript": "~5.9.3"
+  }
+}

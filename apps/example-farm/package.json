@@ -1,0 +1,26 @@
+{
+  "name": "example-farm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "farm build",
+    "dev": "farm",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@radix-ui/react-select": "^2.3.7",
+    "@space-man/react-theme-animation": "^3.0.1",
+    "motion": "^14.0.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@farmfe/cli": "^2.0.0",
+    "@farmfe/core": "^2.0.1",
+    "@farmfe/plugin-react": "^2.0.0",
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "~5.9.3"
+  }
+}

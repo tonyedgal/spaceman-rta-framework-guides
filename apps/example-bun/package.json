@@ -1,0 +1,23 @@
+{
+  "name": "example-bun",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/html.mjs && bun build ./index.html --outdir dist --minify",
+    "dev": "node scripts/html.mjs && bun --port=5190 ./index.html",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@radix-ui/react-select": "^2.3.7",
+    "@space-man/react-theme-animation": "^3.0.1",
+    "motion": "^14.0.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "~5.9.3"
+  }
+}
