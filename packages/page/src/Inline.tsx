@@ -2,9 +2,7 @@ import React from 'react'
 
 const pattern = /`([^`]+)`|\[([^\]]+)\]\(([^)]+)\)/g
 
-export function Inline({
-  text,
-}: Readonly<{ text: string }>): React.JSX.Element {
+export function Inline({ text }: Readonly<{ text: string }>): React.ReactNode {
   const parts: React.ReactNode[] = []
   let last = 0
 
@@ -41,5 +39,5 @@ export function Inline({
 
   if (last < text.length) parts.push(text.slice(last))
 
-  return <>{parts}</>
+  return parts
 }

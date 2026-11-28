@@ -1,4 +1,3 @@
-import type { CodeLine } from '@guides/code/types'
 import * as Dialog from '@radix-ui/react-dialog'
 import { clsx } from 'clsx'
 import {
@@ -9,147 +8,17 @@ import {
 } from 'motion/react'
 import React, { useState } from 'react'
 
-import { guides } from './content.ts'
 import type { GuideId } from './content.ts'
-import { useCopy } from './copy.ts'
-import { CheckIcon, CopyIcon } from './icons.tsx'
 import { dialogMotion, shouldCloseSheet, useIsPhone } from './motion.ts'
-import { getPrompt } from './prompts.ts'
-import { Segmented } from './Segmented.tsx'
+import { PromptPanel } from './PromptPanel.tsx'
+import { text } from './text.ts'
+import type { GuideCode } from './types.ts'
 
-export type GuideCode = Readonly<
-  Record<
-    string,
-    { readonly code: string; readonly tokens: readonly CodeLine[] }
-  >
->
-
-const frameworkOptions = guides.map((item) => ({
-  value: item.id,
-  label: item.label,
-}))
+export type { GuideCode } from './types.ts'
 
 const overlayIn = { opacity: 1, transition: { duration: 0.2 } }
 
 const overlayOut = { opacity: 0, transition: { duration: 0.2 } }
-
-const copyLabels = {
-  idle: 'Copy prompt',
-  copied: 'Copied',
-  failed: 'Copy failed',
-} as const
-
-function CopyPromptButton({
-  prompt,
-}: Readonly<{ prompt: string }>): React.JSX.Element {
-  const { state, copy } = useCopy()
-
-  return (
-    <button
-      type='button'
-      onClick={() => {
-        copy(prompt)
-      }}
-      className='press btn btn-primary min-w-32 max-md:w-full'
-    >
-      {state === 'copied' ? <CheckIcon /> : <CopyIcon />}
-      <span aria-live='polite'>{copyLabels[state]}</span>
-    </button>
-  )
-}
-
-function SheetHandle({
-  onClose,
-  onDragStart,
-}: Readonly<{
-  onClose: () => void
-  onDragStart: (event: React.PointerEvent) => void
-}>): React.JSX.Element {
-  return (
-    <button
-      type='button'
-      aria-label='Close'
-      onClick={onClose}
-      onPointerDown={onDragStart}
-      className='mx-auto grid h-11 w-24 shrink-0 cursor-grab touch-none place-items-center'
-    >
-      <span className='bg-raised dark:bg-ink-6 h-[5px] w-9 rounded-full shadow-[var(--shadow-button)]' />
-    </button>
-  )
-}
-
-function PromptPanel({
-  phone,
-  framework,
-  code,
-  onFrameworkChange,
-  onClose,
-  onDragStart,
-}: Readonly<{
-  phone: boolean
-  framework: GuideId
-  code: GuideCode
-  onFrameworkChange: (framework: GuideId) => void
-  onClose: () => void
-  onDragStart: (event: React.PointerEvent) => void
-}>): React.JSX.Element {
-  const prompt = getPrompt(framework)
-  const tokens = code[`prompt-${framework}`]?.tokens ?? []
-
-  return (
-    <>
-      {phone ? (
-        <SheetHandle onClose={onClose} onDragStart={onDragStart} />
-      ) : null}
-      <header
-        className={clsx(
-          'flex flex-col gap-1 px-5',
-          phone ? 'touch-none pb-4' : 'pt-5 pb-4',
-        )}
-        onPointerDown={(event) => {
-          if (phone) onDragStart(event)
-        }}
-      >
-        <Dialog.Title className='text-ink-12 text-base'>
-          Set up with your agent
-        </Dialog.Title>
-        <Dialog.Description className='text-ink-11 text-sm'>
-          Pick your framework, then paste this prompt into your coding agent.
-        </Dialog.Description>
-      </header>
-      <div className='flex min-h-0 flex-1 flex-col gap-3 px-5'>
-        <Segmented
-          label='Framework'
-          options={frameworkOptions}
-          value={framework}
-          onChange={onFrameworkChange}
-        />
-        <pre
-          data-code=''
-          tabIndex={0}
-          aria-label='Prompt'
-          className='m-0 min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-[var(--radius-container)] p-4 font-mono text-xs leading-5 break-words whitespace-pre-wrap max-md:max-h-[44dvh] md:max-h-80'
-        >
-          {tokens.map((line) => (
-            <span key={line.k} className='block min-h-5'>
-              {line.t.map((token) => (
-                <span key={token.k} style={token.s}>
-                  {token.c}
-                </span>
-              ))}
-            </span>
-          ))}
-        </pre>
-      </div>
-      <footer className='flex gap-2 px-5 pt-4 pb-5 max-md:flex-col-reverse max-md:pb-2'>
-        <Dialog.Close className='press btn btn-secondary max-md:w-full md:mr-auto'>
-          Close
-        </Dialog.Close>
-        <CopyPromptButton prompt={prompt} />
-      </footer>
-    </>
-  )
-}
 
 export function GetStarted({
   initial,
@@ -177,7 +46,7 @@ export function GetStarted({
       }}
     >
       <Dialog.Trigger className={clsx('press btn btn-primary', className)}>
-        Get started
+        {text.getStarted}
       </Dialog.Trigger>
       <AnimatePresence>
         {open ? (
