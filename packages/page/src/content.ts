@@ -84,19 +84,19 @@ const nextGuide: Guide = {
   id: 'next',
   label: 'Next.js',
   path: '/guides/next/',
-  hook: 'useTheme',
+  hook: 'useNextTheme',
   lead: 'Animated light, dark and system themes for the Next.js App Router, with no flash on load.',
-  modesFile: 'ThemeProvider and useTheme()',
-  modesCode: modesCode('ThemeProvider', 'useTheme', '{children}'),
+  modesFile: 'NextThemeProvider and useNextTheme()',
+  modesCode: modesCode('NextThemeProvider', 'useNextTheme', '{children}'),
   adapterIntro:
-    'The Next.js adapter is `ThemeProvider`, also exported as `NextThemeProvider`. It runs in a client component and renders a script that applies the saved theme before hydration. The layout stays a Server Component.',
+    'The Next.js adapter is `NextThemeProvider`. It runs in a client component and renders a script that applies the saved theme before hydration. The layout stays a Server Component.',
   adapter: [
     { id: 'provider', file: 'app/providers.tsx', lang: 'tsx' },
     { id: 'root', file: 'app/layout.tsx', lang: 'tsx' },
   ],
   toggle: { id: 'toggle', file: 'components/theme-toggle.tsx', lang: 'tsx' },
   toggleNote:
-    'Read the theme with `useTheme()`. Put `ref` on the button so the reveal starts from it.',
+    'Read the theme with `useNextTheme()`. Put `ref` on the button so the reveal starts from it.',
   source: `${site.guidesRepo}/tree/main/apps/example-next`,
 }
 
@@ -153,7 +153,7 @@ const tanstackGuide: Guide = {
   source: `${site.guidesRepo}/tree/main/apps/example-tanstack`,
 }
 
-export const guides: readonly Guide[] = [nextGuide, viteGuide, tanstackGuide]
+export const guides: readonly Guide[] = [nextGuide, tanstackGuide, viteGuide]
 
 export function getGuide(id: GuideId): Guide {
   const guide = guides.find((item) => item.id === id)
