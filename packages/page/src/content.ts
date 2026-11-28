@@ -109,12 +109,12 @@ const viteGuide: Guide = {
   modesFile: 'ViteThemeProvider and useViteTheme()',
   modesCode: modesCode('ViteThemeProvider', 'useViteTheme', '<App />'),
   modesNote:
-    'Before React runs, the inline script in `index.html` does the same check for `system` with `matchMedia`, so the first paint already has the right theme.',
+    'Before React runs, `themeScript()` does the same check for `system` with `matchMedia`, so the first paint already has the right theme.',
   adapterIntro:
-    'The Vite adapter is `ViteThemeProvider`, wrapped around the app in `src/main.tsx`. A client-only app paints before React runs, so a small script in `index.html` applies the saved theme first. This guide sets the storage keys to `theme` and `color-theme` so the script can read them.',
+    'The Vite adapter is `ViteThemeProvider`, wrapped around the app in `src/main.tsx`. A client-only app paints before React runs, so the `themeScript()` plugin in `vite.config.ts` puts a script at the start of `<head>` that applies the saved theme first. Pass the plugin the same storage keys and color themes as the provider.',
   adapter: [
     { id: 'provider', file: 'src/main.tsx', lang: 'tsx' },
-    { id: 'root', file: 'index.html', lang: 'html' },
+    { id: 'root', file: 'vite.config.ts', lang: 'tsx' },
   ],
   toggle: {
     id: 'toggle',
