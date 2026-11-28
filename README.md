@@ -9,9 +9,9 @@ in each framework it supports, plus one plain React example per build tool.
 
 | Guide                | Live                                     | Source                                             | Setup                                                             |
 | -------------------- | ---------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------- |
-| Next.js (App Router) | https://rta.spaceman.sh/guides/next/     | [`apps/example-next`](./apps/example-next)         | `ThemeProvider` in a client wrapper, pre-hydration script         |
-| Vite (React SPA)     | https://rta.spaceman.sh/guides/vite/     | [`apps/example-vite`](./apps/example-vite)         | `ViteThemeProvider`, `themeScript()` Vite plugin                  |
+| Next.js (App Router) | https://rta.spaceman.sh/guides/next/     | [`apps/example-next`](./apps/example-next)         | `NextThemeProvider` in a client wrapper, pre-hydration script     |
 | TanStack Start       | https://rta.spaceman.sh/guides/tanstack/ | [`apps/example-tanstack`](./apps/example-tanstack) | `TanStackStartThemeScript` + `TanStackThemeProvider`, prerendered |
+| Vite (React SPA)     | https://rta.spaceman.sh/guides/vite/     | [`apps/example-vite`](./apps/example-vite)         | `ViteThemeProvider`, `themeScript()` Vite plugin                  |
 
 Each guide is one page in the rta.spaceman.sh design: the light, dark and system modes
 with a live switch, the framework adapter code (read from the app's own files at build

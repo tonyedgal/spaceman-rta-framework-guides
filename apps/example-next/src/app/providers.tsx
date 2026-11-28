@@ -3,13 +3,13 @@
 import React from 'react'
 import type { ReactNode } from 'react'
 
-import { ThemeProvider } from '@space-man/react-theme-animation'
+import { NextThemeProvider } from '@space-man/react-theme-animation'
 
 export function Providers({
   children,
 }: Readonly<{ children: ReactNode }>): React.JSX.Element {
   return (
-    <ThemeProvider
+    <NextThemeProvider
       defaultTheme='system'
       themes={['light', 'dark', 'system']}
       defaultColorTheme='default'
@@ -23,6 +23,6 @@ export function Providers({
       ]}
     >
       {children}
-    </ThemeProvider>
+    </NextThemeProvider>
   )
 }
