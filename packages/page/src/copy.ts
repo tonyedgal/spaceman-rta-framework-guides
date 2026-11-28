@@ -2,10 +2,12 @@ import { useState } from 'react'
 
 export type CopyState = 'idle' | 'copied' | 'failed'
 
-export function useCopy(): {
+export interface CopyApi {
   readonly state: CopyState
   readonly copy: (text: string) => void
-} {
+}
+
+export function useCopy(): CopyApi {
   const [state, setState] = useState<CopyState>('idle')
 
   const copy = (text: string): void => {
