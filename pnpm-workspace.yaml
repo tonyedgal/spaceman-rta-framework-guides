@@ -11,3 +11,6 @@ onlyBuiltDependencies:
   - esbuild
   - sharp
   - workerd
+
+overrides:
+  '@space-man/react-theme-animation': link:../worktrees/spaceman-landing/packages/react-theme-animation

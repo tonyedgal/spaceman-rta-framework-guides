@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@space-man/react-theme-animation': link:../worktrees/spaceman-landing/packages/react-theme-animation
+
 importers:
 
   .:
@@ -36,8 +39,8 @@ importers:
         specifier: ^2.3.7
         version: 2.4.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@space-man/react-theme-animation':
-        specifier: ^3.0.1
-        version: 3.0.1(@radix-ui/react-select@2.4.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(motion@14.14.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        specifier: link:../../../worktrees/spaceman-landing/packages/react-theme-animation
+        version: link:../../../worktrees/spaceman-landing/packages/react-theme-animation
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -88,8 +91,8 @@ importers:
         specifier: ^2.3.7
         version: 2.4.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@space-man/react-theme-animation':
-        specifier: ^3.0.1
-        version: 3.0.1(@radix-ui/react-select@2.4.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(motion@14.14.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        specifier: link:../../../worktrees/spaceman-landing/packages/react-theme-animation
+        version: link:../../../worktrees/spaceman-landing/packages/react-theme-animation
       '@tanstack/react-router':
         specifier: ^1.170.46
         version: 1.170.46(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -146,8 +149,8 @@ importers:
         specifier: ^2.3.7
         version: 2.4.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@space-man/react-theme-animation':
-        specifier: ^3.0.1
-        version: 3.0.1(@radix-ui/react-select@2.4.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(motion@14.14.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        specifier: link:../../../worktrees/spaceman-landing/packages/react-theme-animation
+        version: link:../../../worktrees/spaceman-landing/packages/react-theme-animation
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -1404,14 +1407,6 @@ packages:
   '@sindresorhus/is@7.2.0':
     resolution: {integrity: sha512-P1Cz1dWaFfR4IR+U13mqqiGsLFf1KbayybWwdd2vfctdV6hDpUkgCY0nKOLLTMSoRd/jJNjtbqzf13K8DCCXQw==}
     engines: {node: '>=18'}
-
-  '@space-man/react-theme-animation@3.0.1':
-    resolution: {integrity: sha512-nOYPsouGO1PAPBnuvHlzptcWsf80UF1l23LavB71sB5UEpB1FcXz7Iuki2umqdHkw4apihh+M4q0l3ORZfI5mw==}
-    peerDependencies:
-      '@radix-ui/react-select': '>=2'
-      motion: '>=12'
-      react: '>=18'
-      react-dom: '>=18'
 
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
@@ -3735,14 +3730,6 @@ snapshots:
   '@shikijs/vscode-textmate@10.1.0': {}
 
   '@sindresorhus/is@7.2.0': {}
-
-  '@space-man/react-theme-animation@3.0.1(@radix-ui/react-select@2.4.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(motion@14.14.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
-    dependencies:
-      '@radix-ui/react-select': 2.4.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      clsx: 2.1.1
-      motion: 14.14.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
-      react: 19.3.0
-      react-dom: 19.3.0(react@19.3.0)
 
   '@speed-highlight/core@1.2.24': {}
 
