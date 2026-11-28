@@ -3,22 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script>
-      ;(function () {
-        try {
-          var d = document.documentElement
-          var theme = localStorage.getItem('theme') || 'system'
-          var color = localStorage.getItem('color-theme') || 'default'
-          var dark =
-            theme === 'dark' ||
-            (theme === 'system' &&
-              window.matchMedia('(prefers-color-scheme: dark)').matches)
-          if (dark) d.classList.add('dark')
-          d.style.colorScheme = dark ? 'dark' : 'light'
-          d.classList.add('theme-' + color)
-        } catch (e) {}
-      })()
-    </script>
     <title>Vite theme animation guide · Spaceman React Theme Animation</title>
     <meta
       name="description"
