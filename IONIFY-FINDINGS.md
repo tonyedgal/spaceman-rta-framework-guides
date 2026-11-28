@@ -68,6 +68,13 @@ export default defineConfig({ entry: '/src/router.tsx' })
 TanStack Start also needs its Vite plugin for file routes, server functions and
 prerendering, which Ionify does not run. It keeps `vite build`.
 
+### example-ionify (added 2026-11-28)
+
+A plain React app with no alias and no Tailwind, in [`apps/example-ionify`](./apps/example-ionify). It builds with `ionify build` and runs: the theme script applies a saved dark theme before React, and the toggle works.
+
+- **Packages outside the workspace fail.** With the theme package installed through `link:` (a symlink to a folder outside this repository), every import of it failed with the same `load_transformed failed`. React alone built. Installing the same folder with `file:`, so it sits inside `node_modules/.pnpm`, fixed it.
+- **The source entry tag stays in the output.** The built `index.html` keeps `<script type="module" src="./src/main.tsx">` next to the generated entry, so every page load requests a file that does not exist (a 404).
+
 ## Suggestions for the Ionify author
 
 1. Support `resolve.alias` the way Vite does (`'@': '/src'` and tsconfig `paths`), or name the module that failed in `load_transformed failed`.
@@ -76,3 +83,5 @@ prerendering, which Ionify does not run. It keeps `vite build`.
 4. Fix `ionify migrate` to import from `@ionify/ionify` and to add `@ionify/ionify`, not `ionify`.
 5. Make the scaffold's install work under pnpm's build-script approval.
 6. State which frameworks are supported. The docs imply Vite-style SPAs. A line saying Next.js and TanStack Start are not supported yet would save time.
+7. Resolve packages that are symlinked from outside the workspace, the way `pnpm link` sets them up.
+8. Replace the source entry `<script>` in `index.html` with the built entry instead of keeping both.
