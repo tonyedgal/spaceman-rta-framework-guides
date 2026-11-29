@@ -21,16 +21,15 @@ const overlayIn = { opacity: 1, transition: { duration: 0.2 } }
 const overlayOut = { opacity: 0, transition: { duration: 0.2 } }
 
 export function GetStarted({
-  initial,
+  guide,
   code,
   className,
 }: Readonly<{
-  initial: GuideId
+  guide: GuideId
   code: GuideCode
   className?: string
 }>): React.JSX.Element {
   const [open, setOpen] = useState(false)
-  const [framework, setFramework] = useState<GuideId>(initial)
   const phone = useIsPhone()
   const reduced = useReducedMotion() === true
   const dragControls = useDragControls()
@@ -38,13 +37,7 @@ export function GetStarted({
   const draggable = phone && !reduced
 
   return (
-    <Dialog.Root
-      open={open}
-      onOpenChange={(next) => {
-        if (next) setFramework(initial)
-        setOpen(next)
-      }}
-    >
+    <Dialog.Root open={open} onOpenChange={setOpen}>
       <Dialog.Trigger className={clsx('press btn btn-primary', className)}>
         {text.getStarted}
       </Dialog.Trigger>
@@ -89,9 +82,8 @@ export function GetStarted({
               >
                 <PromptPanel
                   phone={phone}
-                  framework={framework}
+                  guide={guide}
                   code={code}
-                  onFrameworkChange={setFramework}
                   onClose={() => {
                     setOpen(false)
                   }}
