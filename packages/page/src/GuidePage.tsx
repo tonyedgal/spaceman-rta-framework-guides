@@ -55,7 +55,7 @@ export function GuidePage({
           {guide.lead}
         </p>
         <div className='flex gap-2 max-md:flex-col max-md:gap-3'>
-          <GetStarted initial={id} code={code} className='max-md:w-full' />
+          <GetStarted guide={id} code={code} className='max-md:w-full' />
           <a href={site.home} className='press btn btn-secondary max-md:w-full'>
             {text.allFrameworks}
           </a>
@@ -124,7 +124,7 @@ export function GuidePage({
           <p className='text-ink-11 text-sm text-pretty'>{text.proceedLead}</p>
         </div>
         <div className='flex flex-wrap gap-2 max-md:flex-col max-md:gap-3'>
-          <GetStarted initial={id} code={code} className='max-md:w-full' />
+          <GetStarted guide={id} code={code} className='max-md:w-full' />
           {others.map((item) => (
             <a
               key={item.id}

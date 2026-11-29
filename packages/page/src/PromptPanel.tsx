@@ -2,37 +2,28 @@ import * as Dialog from '@radix-ui/react-dialog'
 import { clsx } from 'clsx'
 import React from 'react'
 
-import { guides } from './content.ts'
 import type { GuideId } from './content.ts'
 import { CopyPromptButton } from './CopyPromptButton.tsx'
 import { getPrompt } from './prompts.ts'
-import { Segmented } from './Segmented.tsx'
 import { SheetHandle } from './SheetHandle.tsx'
 import { text } from './text.ts'
 import type { GuideCode } from './types.ts'
 
-const frameworkOptions = guides.map((item) => ({
-  value: item.id,
-  label: item.label,
-}))
-
 export function PromptPanel({
   phone,
-  framework,
+  guide,
   code,
-  onFrameworkChange,
   onClose,
   onDragStart,
 }: Readonly<{
   phone: boolean
-  framework: GuideId
+  guide: GuideId
   code: GuideCode
-  onFrameworkChange: (framework: GuideId) => void
   onClose: () => void
   onDragStart: (event: Readonly<React.PointerEvent>) => void
 }>): React.JSX.Element {
-  const prompt = getPrompt(framework)
-  const tokens = code[`prompt-${framework}`]?.tokens ?? []
+  const prompt = getPrompt(guide)
+  const tokens = code[`prompt-${guide}`]?.tokens ?? []
 
   return (
     <>
@@ -56,12 +47,6 @@ export function PromptPanel({
         </Dialog.Description>
       </header>
       <div className='flex min-h-0 flex-1 flex-col gap-3 px-5'>
-        <Segmented
-          label={text.framework}
-          options={frameworkOptions}
-          value={framework}
-          onChange={onFrameworkChange}
-        />
         <pre
           data-code=''
           tabIndex={0}

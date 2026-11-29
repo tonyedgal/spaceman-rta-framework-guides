@@ -26,9 +26,7 @@ export const text = {
   empty: '–',
   getStarted: 'Get started',
   dialogTitle: 'Set up with your agent',
-  dialogLead:
-    'Pick your framework, then paste this prompt into your coding agent.',
-  framework: 'Framework',
+  dialogLead: 'Paste this prompt into your coding agent.',
   prompt: 'Prompt',
   close: 'Close',
   period: '.',
