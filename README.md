@@ -76,8 +76,3 @@ pnpm deploy:next
 pnpm deploy:vite
 pnpm deploy:tanstack
 ```
-
-## Ionify
-
-[IONIFY-FINDINGS.md](./IONIFY-FINDINGS.md) records what happened when each guide was
-built with `ionify build`.

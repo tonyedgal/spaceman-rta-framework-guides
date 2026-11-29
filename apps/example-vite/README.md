@@ -13,5 +13,3 @@ Vite React SPA setup for `@space-man/react-theme-animation`.
 pnpm --filter example-vite dev    # http://localhost:5182/guides/vite/
 pnpm --filter example-vite build  # dist/ and deploy/guides/vite/
 ```
-
-`ionify.config.ts` is kept for the Ionify experiment. See `IONIFY-FINDINGS.md` at the repository root.
