@@ -4,7 +4,7 @@ const install =
   'Install @space-man/react-theme-animation with the project’s package manager. It needs React 18 or newer. If a release-age policy blocks the install, stop and ask me instead of changing it.'
 
 const tailwind =
-  "If the app uses Tailwind CSS v4, add `@custom-variant dark (&:is(.dark *));` to the global stylesheet and define the dark values under `.dark`."
+  'If the app uses Tailwind CSS v4, add `@custom-variant dark (&:is(.dark *));` to the global stylesheet and define the dark values under `.dark`.'
 
 const docs = 'node_modules/@space-man/react-theme-animation/docs'
 
